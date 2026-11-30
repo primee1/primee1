@@ -2,6 +2,7 @@
 <p align="center"><strong>Cybersecurity · Web Application Security</strong></p>
 <p align="center">
   <a href="https://github.com/primee1?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-24292F?style=flat-square&amp;logo=github"></a>
+  <a href="https://www.linkedin.com/in/mostafaashraf2005"><img alt="Connect with Mostafa on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin"></a>
 </p>
 
 I’m a Computer Science student at EELU. I’m interested in web penetration testing and how AI can support threat detection.
