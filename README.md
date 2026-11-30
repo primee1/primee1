@@ -1,19 +1,23 @@
-## Hi, I’m Mostafa 👋
+<h1 align="center">Mostafa Ashraf</h1>
+<p align="center"><strong>Cybersecurity · Web Application Security</strong></p>
+<p align="center">
+  <a href="https://github.com/primee1?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-24292F?style=flat-square&amp;logo=github"></a>
+</p>
 
-I’m a **Computer Science student in the IT department at EELU** with a focus on **cybersecurity**, especially web application security.
+I’m a Computer Science student at EELU. I’m interested in web penetration testing and how AI can support threat detection.
 
-[![GitHub @primee1](https://img.shields.io/badge/GitHub-%40primee1-24292F?style=flat-square&logo=github)](https://github.com/primee1)
+## 🛡️ Hands-on security work
 
-## ⚡ Quick Facts
+- Worked on web security training scenarios and checked that their challenge flows worked locally.
+- Tested sign-in, session handling, and access controls to check that users could reach only their own data.
+- Tested file upload validation and limits on concurrent requests.
+- Reviewed how third-party browser automation handles credentials and authenticated sessions.
 
-- 🔍 I’m interested in **web penetration testing** and how applications protect user accounts and data.
-- 🤖 I’m exploring how **AI** can support threat detection.
+## 🧰 Tools I use
 
-## 🛡️ Hands-on Security Work
-
-- Worked on **web security training scenarios** and verified challenge flows in a local environment.
-- Tested **sign-in, session handling, and access controls**, including whether users could access only their own data.
-- Worked on **file upload protections** and tested validation and limits on concurrent requests.
-- Ran **secret scans** with Gitleaks and worked with dependency vulnerability checks.
-- Worked through a **security review of third-party browser automation**, focusing on how it handled credentials and authenticated sessions.
-- Tested **DNS filtering** for malware-blocking behavior using designated test domains.
+| Tool | How I’ve used it |
+| --- | --- |
+| **Playwright** | Running browser tests for authentication and session flows |
+| **Gitleaks** | Scanning source code and Git history for exposed secrets |
+| **GitHub Actions** | Setting up automated secret scanning and dependency checks |
+| **Cloudflare DNS** | Checking malware-domain filtering with designated test domains |
