@@ -17,7 +17,3 @@ I’m a **Computer Science student in the IT department at EELU** with a focus o
 - Ran **secret scans** with Gitleaks and worked with dependency vulnerability checks.
 - Worked through a **security review of third-party browser automation**, focusing on how it handled credentials and authenticated sessions.
 - Tested **DNS filtering** for malware-blocking behavior using designated test domains.
-
-## 📊 GitHub Stats
-
-[![Public GitHub statistics for @primee1](https://github-readme-stats.vercel.app/api?username=primee1&show_icons=true&hide_rank=true&theme=transparent)](https://github.com/primee1#js-contribution-activity)
