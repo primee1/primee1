@@ -1,12 +1,9 @@
-# Hi, I’m Mostafa
+## Hey, I’m Mostafa 👋
 
-**Cybersecurity · Backend Development**
+I’m interested in **web application security** and **backend development**. I build APIs and study how web apps protect user accounts and data.
 
-## What I’m studying
+## ⚡ Quick Facts
 
-I’m studying web application security and the fundamentals of penetration testing, with a focus on authentication, session management, and access control.
-
-## Hands-on experience
-
-- Built REST APIs with sign-in and permission checks.
-- Wrote tests for session handling and checked that users could only access their own data.
+- 🔍 Studying the fundamentals of **web penetration testing**, with a focus on authentication, session management, and access control.
+- 🛠️ Built **REST APIs** with sign-in and permission checks.
+- 🧪 Tested **session handling** and verified that users could only access their own data.
